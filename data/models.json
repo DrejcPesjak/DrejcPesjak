@@ -1,6 +1,6 @@
 {
-  "candidate_count": 216,
-  "date": "2026-11-28",
+  "candidate_count": 219,
+  "date": "2026-11-29",
   "excluded": [
     {
       "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -35,11 +35,11 @@
       "reason": "internal testing / synthetic test model"
     },
     {
-      "id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
+      "id": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+      "id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -55,16 +55,20 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "Qwen/Qwen3-14B-AWQ",
+      "id": "ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
+      "id": "Qwen/Qwen3-14B-AWQ",
       "reason": "adapter or quantized conversion"
     },
     {
       "id": "kindlingai/glm-5.3-exlr8-k2-k3-k4",
       "reason": "total parameter count unavailable"
+    },
+    {
+      "id": "OsaurusAI/Diplodocus-preview-GGUF",
+      "reason": "adapter or quantized conversion"
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
@@ -75,15 +79,11 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
       "id": "ai-sage/GigaChat4-708B-A41B",
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "ai-sage/GigaChat4-37B-A4B",
+      "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -91,23 +91,15 @@
       "reason": "adapter or quantized conversion"
     },
     {
+      "id": "ai-sage/GigaChat4-37B-A4B",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "ccore/Inkling-2-Mini-3D-Coder",
+      "reason": "adapter or quantized conversion"
+    },
+    {
       "id": "ai-sage/GigaChat4-37B-A4B-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "KRAFTON/Raon-1-mini-gguf",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "Lucebox/LuceLoop-26B-Fast-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "Aleph-Alpha/Kolibri-1.1-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "Ex0bit/Inkblot-2-mini",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -119,11 +111,19 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+      "id": "ccore/CCORE-Web-Coder-4B",
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "ccore/CCORE-Web-Coder-4B",
+      "id": "webAI-Official/TwIL-8B",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "litert-community/Gemma3-1B-IT",
+      "reason": "total parameter count unavailable"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -131,7 +131,19 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "webAI-Official/TwIL-8B",
+      "id": "Lucebox/LuceLoop-26B-Fast-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "KRAFTON/Raon-1-mini-gguf",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "Ex0bit/Inkblot-2-mini",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -147,11 +159,11 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
+      "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -167,11 +179,11 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "cdiamond/Qwen3.8-27B-iMatrix-NVFP4-MTP-GGUF",
+      "id": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+      "id": "cdiamond/Qwen3.8-27B-iMatrix-NVFP4-MTP-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -203,15 +215,15 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "unsloth/gemma-4-12b-it-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
       "id": "lmstudio-community/Qwen3.8-27B-MLX-5bit",
       "reason": "adapter or quantized conversion"
     },
     {
       "id": "byteshape/Qwen3.8-27B-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "unsloth/gemma-4-12b-it-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -227,11 +239,11 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "prism-ml/Ternary-Bonsai-2-2B-gguf",
+      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "id": "prism-ml/Ternary-Bonsai-2-2B-gguf",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -259,6 +271,34 @@
       "reason": "adapter or quantized conversion"
     },
     {
+      "id": "DavidAU/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-50X-V2-AGI-NEO-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "sensenova/SenseNova-Loop-9B-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "harness-hub/Inkling-2-Mini-pi-adapted-preview",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "orcarouter/Qwen3.8-27B-Uncensored-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "migtissera/Tess-4.5-26B-A3B-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
       "id": "strata-engine/Hy4-Flash-Strata",
       "reason": "adapter or quantized conversion"
     },
@@ -267,35 +307,7 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "sensenova/SenseNova-Loop-9B-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "orcarouter/Qwen3.8-27B-Uncensored-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "DavidAU/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-50X-V2-AGI-NEO-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "loom-fun/unsloth-Inkling-2-Mini-loom",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "mlx-community/Inkling-2-Mini-oQ4e-mtp",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "AtomicChat/Inkling-2-Mini-GGUF",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF",
+      "id": "sergiogmn/Inkling-2-Mini-Cyber-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -307,11 +319,11 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "lmstudio-community/gemma-4-E4B-it-MLX-6bit",
+      "id": "lmstudio-community/gemma-4-E4B-it-MLX-5bit",
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "lmstudio-community/gemma-4-E4B-it-MLX-5bit",
+      "id": "lmstudio-community/gemma-4-E4B-it-MLX-6bit",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -323,11 +335,11 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "LiquidAI/LFM3-Omni-2B-GGUF",
+      "id": "google/gemma-4-12B-it-qat-w4a16-ct",
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "google/gemma-4-12B-it-qat-w4a16-ct",
+      "id": "LiquidAI/LFM3-Omni-2B-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -375,15 +387,15 @@
       "reason": "adapter or quantized conversion"
     },
     {
+      "id": "ggml-org/Qwen2.5-Omni-3B-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
       "id": "lmstudio-community/gemma-4-E2B-it-MLX-4bit",
       "reason": "adapter or quantized conversion"
     },
     {
       "id": "lmstudio-community/gemma-4-E2B-it-MLX-8bit",
-      "reason": "adapter or quantized conversion"
-    },
-    {
-      "id": "ggml-org/Qwen2.5-Omni-3B-GGUF",
       "reason": "adapter or quantized conversion"
     },
     {
@@ -423,14 +435,6 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "inclusionAI/Duo-1.0-distill",
-      "reason": "total parameter count unavailable"
-    },
-    {
-      "id": "inclusionAI/Duo-1.0-causal-base",
-      "reason": "total parameter count unavailable"
-    },
-    {
       "id": "unsloth/gemma-4-E4B-it-qat-GGUF",
       "reason": "adapter or quantized conversion"
     },
@@ -443,12 +447,24 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "inclusionAI/Duo-1.2-causal-base",
+      "id": "deepseek-ai/Janus-Pro-7B",
       "reason": "total parameter count unavailable"
     },
     {
       "id": "ggml-org/LFM3-Omni-2B-GGUF",
       "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "bartowski/TheDrummer_Spectre-37B-v1-GGUF",
+      "reason": "adapter or quantized conversion"
+    },
+    {
+      "id": "inclusionAI/Duo-1.2-causal-base",
+      "reason": "total parameter count unavailable"
+    },
+    {
+      "id": "inclusionAI/Duo-1.0-distill",
+      "reason": "total parameter count unavailable"
     },
     {
       "id": "inclusionAI/Duo-1.0-distill-quant",
@@ -459,26 +475,22 @@
       "reason": "adapter or quantized conversion"
     },
     {
-      "id": "deepseek-ai/Janus-Pro-7B",
+      "id": "inclusionAI/Duo-1.0-causal-base",
       "reason": "total parameter count unavailable"
-    },
-    {
-      "id": "unsloth/gemma-4-E2B-it-qat-GGUF",
-      "reason": "adapter or quantized conversion"
     }
   ],
   "models": [
     {
-      "downloads": 32180050,
+      "downloads": 30987877,
       "family": "Other",
       "id": "openai-community/gpt2",
-      "likes": 4378,
+      "likes": 4379,
       "params": 137022720,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 24133070,
+      "downloads": 23592099,
       "family": "Other",
       "id": "microsoft/Florence-2-base",
       "likes": 446,
@@ -487,25 +499,25 @@
       "task": "image-text-to-text"
     },
     {
-      "downloads": 13416305,
-      "family": "Qwen / Alibaba",
-      "id": "Qwen/Qwen3-0.6B",
-      "likes": 1947,
-      "params": 751632384,
-      "params_source": "HF safetensors.total",
-      "task": "text-generation"
-    },
-    {
-      "downloads": 13263625,
+      "downloads": 13287432,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3-14B",
-      "likes": 560,
+      "likes": 561,
       "params": 14768307200,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 12389583,
+      "downloads": 13124009,
+      "family": "Qwen / Alibaba",
+      "id": "Qwen/Qwen3-0.6B",
+      "likes": 1950,
+      "params": 751632384,
+      "params_source": "HF safetensors.total",
+      "task": "text-generation"
+    },
+    {
+      "downloads": 12588083,
       "family": "DeepSeek",
       "id": "deepseek-ai/DeepSeek-V3.2",
       "likes": 1622,
@@ -514,16 +526,16 @@
       "task": "text-generation"
     },
     {
-      "downloads": 11311572,
+      "downloads": 12137150,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3-4B-Instruct-2507",
-      "likes": 1076,
+      "likes": 1077,
       "params": 4022468096,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 6346735,
+      "downloads": 6265197,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen2.5-7B-Instruct",
       "likes": 2512,
@@ -532,25 +544,25 @@
       "task": "text-generation"
     },
     {
-      "downloads": 5971792,
+      "downloads": 5864710,
       "family": "Other",
       "id": "zai-org/GLM-5.3-Flash",
-      "likes": 3367,
+      "likes": 3371,
       "params": 321323031390,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 5595700,
+      "downloads": 5507087,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3.8-27B",
-      "likes": 21962,
+      "likes": 22031,
       "params": 27781427952,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 5511811,
+      "downloads": 5412224,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3-8B",
       "likes": 2221,
@@ -559,43 +571,43 @@
       "task": "text-generation"
     },
     {
-      "downloads": 5478357,
+      "downloads": 5390731,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3.5-9B",
-      "likes": 2460,
+      "likes": 2465,
       "params": 9653104368,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 5198482,
+      "downloads": 5162750,
       "family": "Other",
       "id": "baidu/Unlimited-OCR",
-      "likes": 5060,
+      "likes": 5091,
       "params": 3336106240,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 5050708,
+      "downloads": 4996880,
       "family": "OpenAI",
       "id": "openai/gpt-oss-20b",
-      "likes": 5365,
+      "likes": 5368,
       "params": 20914757184,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 5011502,
+      "downloads": 4898763,
       "family": "Google",
       "id": "google/gemma-4-31B-it",
-      "likes": 4469,
+      "likes": 4475,
       "params": 31273088876,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 4841298,
+      "downloads": 4840985,
       "family": "Other",
       "id": "dphn/dolphin-2.9.1-yi-1.5-34b",
       "likes": 93,
@@ -604,16 +616,16 @@
       "task": "text-generation"
     },
     {
-      "downloads": 4810475,
+      "downloads": 4763469,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3.5-2B",
-      "likes": 505,
+      "likes": 506,
       "params": 2274069824,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 4618409,
+      "downloads": 4510671,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen2.5-1.5B-Instruct",
       "likes": 962,
@@ -622,25 +634,25 @@
       "task": "text-generation"
     },
     {
-      "downloads": 4282541,
+      "downloads": 4183286,
       "family": "Google",
       "id": "google/gemma-4-26B-A4B-it",
-      "likes": 1831,
+      "likes": 1836,
       "params": 25805936206,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 4278232,
+      "downloads": 4181564,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen2.5-VL-7B-Instruct",
-      "likes": 1783,
+      "likes": 1784,
       "params": 8292166656,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 4258681,
+      "downloads": 4144748,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3-VL-8B-Instruct",
       "likes": 1283,
@@ -649,25 +661,16 @@
       "task": "image-text-to-text"
     },
     {
-      "downloads": 3923390,
+      "downloads": 3873214,
       "family": "Google",
       "id": "google/gemma-4-E4B-it",
-      "likes": 1990,
+      "likes": 1994,
       "params": 7996156490,
       "params_source": "HF safetensors.total",
       "task": "any-to-any"
     },
     {
-      "downloads": 3802094,
-      "family": "Meta",
-      "id": "meta-llama/Llama-3.1-8B-Instruct",
-      "likes": 9173,
-      "params": 8030261248,
-      "params_source": "HF safetensors.total",
-      "task": "text-generation"
-    },
-    {
-      "downloads": 3779657,
+      "downloads": 3808719,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3-32B",
       "likes": 801,
@@ -676,25 +679,34 @@
       "task": "text-generation"
     },
     {
-      "downloads": 3523663,
+      "downloads": 3769894,
+      "family": "Meta",
+      "id": "meta-llama/Llama-3.1-8B-Instruct",
+      "likes": 9208,
+      "params": 8030261248,
+      "params_source": "HF safetensors.total",
+      "task": "text-generation"
+    },
+    {
+      "downloads": 3462202,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen2.5-0.5B-Instruct",
-      "likes": 768,
+      "likes": 770,
       "params": 494032768,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 3261704,
+      "downloads": 3107677,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3.5-4B",
-      "likes": 1293,
+      "likes": 1297,
       "params": 4659865088,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 2927571,
+      "downloads": 2930991,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3-4B",
       "likes": 811,
@@ -703,25 +715,25 @@
       "task": "text-generation"
     },
     {
-      "downloads": 2897708,
+      "downloads": 2839630,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3.6-35B-A3B",
-      "likes": 3194,
+      "likes": 3199,
       "params": 35951822704,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 2487527,
+      "downloads": 2439185,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3-1.7B",
-      "likes": 639,
+      "likes": 640,
       "params": 2031739904,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 2381354,
+      "downloads": 2362387,
       "family": "Other",
       "id": "vikhyatk/moondream2",
       "likes": 1455,
@@ -730,43 +742,52 @@
       "task": "image-text-to-text"
     },
     {
-      "downloads": 2369174,
+      "downloads": 2360874,
       "family": "Google",
       "id": "google/gemma-4-E2B-it",
-      "likes": 1184,
+      "likes": 1183,
       "params": 5123178051,
       "params_source": "HF safetensors.total",
       "task": "any-to-any"
     },
     {
-      "downloads": 2248195,
+      "downloads": 2231366,
       "family": "OpenAI",
       "id": "openai/gpt-oss-120b",
-      "likes": 5578,
+      "likes": 5579,
       "params": 116829156672,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 2211039,
+      "downloads": 2186989,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3.6-27B",
-      "likes": 2366,
+      "likes": 2367,
       "params": 27781427952,
       "params_source": "HF safetensors.total",
       "task": "image-text-to-text"
     },
     {
-      "downloads": 1951114,
+      "downloads": 1937326,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-      "likes": 1358,
+      "likes": 1359,
       "params": 30532122624,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 1927709,
+      "downloads": 1837038,
+      "family": "Qwen / Alibaba",
+      "id": "Qwen/Qwen2.5-3B-Instruct",
+      "likes": 650,
+      "params": 3085938688,
+      "params_source": "HF safetensors.total",
+      "task": "text-generation"
+    },
+    {
+      "downloads": 1816543,
       "family": "Other",
       "id": "EleutherAI/pythia-160m",
       "likes": 68,
@@ -775,16 +796,7 @@
       "task": "text-generation"
     },
     {
-      "downloads": 1825736,
-      "family": "Qwen / Alibaba",
-      "id": "Qwen/Qwen2.5-3B-Instruct",
-      "likes": 649,
-      "params": 3085938688,
-      "params_source": "HF safetensors.total",
-      "task": "text-generation"
-    },
-    {
-      "downloads": 1677946,
+      "downloads": 1671761,
       "family": "Qwen / Alibaba",
       "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
       "likes": 881,
@@ -793,79 +805,70 @@
       "task": "text-generation"
     },
     {
-      "downloads": 3585,
+      "downloads": 4711,
       "family": "Other",
       "id": "baidu/ERNIE-5.5-Flash-Preview",
-      "likes": 400,
+      "likes": 438,
       "params": 299559241286,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 1951,
+      "downloads": 2243,
       "family": "Other",
       "id": "KRAFTON/Raon-1-mini",
-      "likes": 208,
+      "likes": 233,
       "params": 28783231202,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 2606,
-      "family": "Other",
-      "id": "inclusionAI/LingSante-3.1-flash",
-      "likes": 256,
-      "params": 572120680768,
-      "params_source": "HF safetensors.total",
-      "task": "text-generation"
-    },
-    {
-      "downloads": 2072,
+      "downloads": 2357,
       "family": "Other",
       "id": "Aleph-Alpha/Kolibri-1.1",
-      "likes": 223,
+      "likes": 239,
       "params": 75112665344,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 1718,
+      "downloads": 2813,
+      "family": "Other",
+      "id": "inclusionAI/LingSante-3.1-flash",
+      "likes": 287,
+      "params": 572120680768,
+      "params_source": "HF safetensors.total",
+      "task": "text-generation"
+    },
+    {
+      "downloads": 1980,
       "family": "Other",
       "id": "MemTensor/MemT-1.0-Pro",
-      "likes": 179,
+      "likes": 222,
       "params": 564752562944,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 506024,
+      "downloads": 521975,
       "family": "Meta",
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "likes": 6807,
+      "likes": 6872,
       "params": 8030261248,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 483,
+      "downloads": 5791,
       "family": "Other",
-      "id": "Akahsizrr/voltron-1.1-mini",
-      "likes": 63,
-      "params": 1990945536,
+      "id": "MemTensor/MemT-1.0-Flash",
+      "likes": 153,
+      "params": 287943175511,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 9084,
-      "family": "Other",
-      "id": "incoai/Inkling-2-Mini-DFlash2",
-      "likes": 40,
-      "params": 494983424,
-      "params_source": "HF safetensors.total",
-      "task": "text-generation"
-    },
-    {
-      "downloads": 7486,
+      "downloads": 7944,
       "family": "Other",
       "id": "microsoft/Aion-1.0-Instruct-2.3B",
       "likes": 409,
@@ -874,29 +877,38 @@
       "task": "text-generation"
     },
     {
-      "downloads": 6854,
-      "family": "Other",
-      "id": "MemTensor/MemT-1.0-Flash",
-      "likes": 151,
-      "params": 287943175511,
+      "downloads": 621245,
+      "family": "Meta",
+      "id": "meta-llama/Llama-3.2-3B-Instruct",
+      "likes": 3110,
+      "params": 3212749824,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 143709,
+      "downloads": 188206,
+      "family": "Google",
+      "id": "google/gemma-3-1b-it",
+      "likes": 1382,
+      "params": 999885952,
+      "params_source": "HF safetensors.total",
+      "task": "text-generation"
+    },
+    {
+      "downloads": 137727,
       "family": "Other",
       "id": "LiquidAI/LFM3-1.7B",
-      "likes": 2004,
+      "likes": 2009,
       "params": 1728801536,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     },
     {
-      "downloads": 190278,
-      "family": "Google",
-      "id": "google/gemma-3-1b-it",
-      "likes": 1374,
-      "params": 999885952,
+      "downloads": 622,
+      "family": "Other",
+      "id": "Akahsizrr/voltron-1.1-mini",
+      "likes": 90,
+      "params": 1990945536,
       "params_source": "HF safetensors.total",
       "task": "text-generation"
     }
