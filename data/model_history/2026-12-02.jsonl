@@ -1,0 +1,48 @@
+{"downloads": 909, "family": "Other", "id": "Akahsizrr/voltron-1.1-mini", "likes": 96, "params": 1990945536, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 3148, "family": "Other", "id": "Aleph-Alpha/Kolibri-1.1", "likes": 282, "params": 75112665344, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 43, "family": "Other", "id": "Amazon-FMR/Ergo-bf16", "likes": 41, "params": 1105550933760, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 1419, "family": "Other", "id": "InfiX-ai/InfiX-V1-base", "likes": 1041, "params": 210619581312, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 3077, "family": "Other", "id": "KRAFTON/Raon-1-mini", "likes": 330, "params": 28783231202, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 134697, "family": "Other", "id": "LiquidAI/LFM3-1.7B", "likes": 2057, "params": 1728801536, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 3448865, "family": "Qwen / Alibaba", "id": "Qwen/Qwen2.5-0.5B-Instruct", "likes": 779, "params": 494032768, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 4398910, "family": "Qwen / Alibaba", "id": "Qwen/Qwen2.5-1.5B-Instruct", "likes": 964, "params": 1543714304, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 1901087, "family": "Qwen / Alibaba", "id": "Qwen/Qwen2.5-3B-Instruct", "likes": 652, "params": 3085938688, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 5820814, "family": "Qwen / Alibaba", "id": "Qwen/Qwen2.5-7B-Instruct", "likes": 2516, "params": 7615616512, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 1652559, "family": "Qwen / Alibaba", "id": "Qwen/Qwen2.5-Coder-7B-Instruct", "likes": 884, "params": 7615616512, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 3929583, "family": "Qwen / Alibaba", "id": "Qwen/Qwen2.5-VL-7B-Instruct", "likes": 1786, "params": 8292166656, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 12852598, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3-0.6B", "likes": 1955, "params": 751632384, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 2423199, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3-1.7B", "likes": 644, "params": 2031739904, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 13356073, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3-14B", "likes": 563, "params": 14768307200, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 3936978, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3-32B", "likes": 801, "params": 32762123264, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 3085956, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3-4B", "likes": 811, "params": 4022468096, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 15653870, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3-4B-Instruct-2507", "likes": 1084, "params": 4022468096, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 5410511, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3-8B", "likes": 2229, "params": 8190735360, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 1931976, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct", "likes": 1366, "params": 30532122624, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 3963926, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3-VL-8B-Instruct", "likes": 1285, "params": 8767123696, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 4804140, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3.5-2B", "likes": 509, "params": 2274069824, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 3052533, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3.5-4B", "likes": 1312, "params": 4659865088, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 5389044, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3.5-9B", "likes": 2478, "params": 9653104368, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 2137695, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3.6-27B", "likes": 2370, "params": 27781427952, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 2904166, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3.6-35B-A3B", "likes": 3217, "params": 35951822704, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 4953420, "family": "Qwen / Alibaba", "id": "Qwen/Qwen3.8-27B", "likes": 22242, "params": 27781427952, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 3098, "family": "Other", "id": "allenai/olmicro-275m-base", "likes": 25, "params": 275493760, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 7295, "family": "Other", "id": "baidu/ERNIE-5.5-Flash-Preview", "likes": 544, "params": 299559241286, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 5125601, "family": "Other", "id": "baidu/Unlimited-OCR", "likes": 5101, "params": 3336106240, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 13207405, "family": "DeepSeek", "id": "deepseek-ai/DeepSeek-V3.2", "likes": 1626, "params": 685355329792, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 4837304, "family": "Other", "id": "dphn/dolphin-2.9.1-yi-1.5-34b", "likes": 94, "params": 34388917248, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 36, "family": "Google", "id": "google/cellgemma-e4b", "likes": 190, "params": 7730531370, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 1599724, "family": "Google", "id": "google/gemma-4-12B-it", "likes": 1777, "params": 11959730224, "params_source": "HF safetensors.total", "task": "any-to-any"}
+{"downloads": 4080439, "family": "Google", "id": "google/gemma-4-26B-A4B-it", "likes": 1879, "params": 25805936206, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 4978133, "family": "Google", "id": "google/gemma-4-31B-it", "likes": 4528, "params": 31273088876, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 2424863, "family": "Google", "id": "google/gemma-4-E2B-it", "likes": 1189, "params": 5123178051, "params_source": "HF safetensors.total", "task": "any-to-any"}
+{"downloads": 3865878, "family": "Google", "id": "google/gemma-4-E4B-it", "likes": 2018, "params": 7996156490, "params_source": "HF safetensors.total", "task": "any-to-any"}
+{"downloads": 3385, "family": "Other", "id": "inclusionAI/LingSante-3.1-flash", "likes": 350, "params": 572120680768, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 3761846, "family": "Meta", "id": "meta-llama/Llama-3.1-8B-Instruct", "likes": 9254, "params": 8030261248, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 615237, "family": "Meta", "id": "meta-llama/Llama-3.2-3B-Instruct", "likes": 3140, "params": 3212749824, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 548518, "family": "Meta", "id": "meta-llama/Meta-Llama-3-8B-Instruct", "likes": 7017, "params": 8030261248, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 22477555, "family": "Other", "id": "microsoft/Florence-2-base", "likes": 450, "params": 231567705, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 30356318, "family": "Other", "id": "openai-community/gpt2", "likes": 4385, "params": 137022720, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 2205931, "family": "OpenAI", "id": "openai/gpt-oss-120b", "likes": 5590, "params": 116829156672, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 5188235, "family": "OpenAI", "id": "openai/gpt-oss-20b", "likes": 5387, "params": 20914757184, "params_source": "HF safetensors.total", "task": "text-generation"}
+{"downloads": 2327315, "family": "Other", "id": "vikhyatk/moondream2", "likes": 1455, "params": 1927237104, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
+{"downloads": 5699553, "family": "Other", "id": "zai-org/GLM-5.3-Flash", "likes": 3390, "params": 321323031390, "params_source": "HF safetensors.total", "task": "image-text-to-text"}
