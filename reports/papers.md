@@ -4,6 +4,91 @@ Dates are HF daily-list dates, not original publication dates. Repeat appearance
 
 Label sources distinguish Codex bootstrap review, local keyword rules, and optional HF inference. Rule scores are heuristic; they are not calibrated probabilities. [Bootstrap audit](labeling-bootstrap.md) · [Rule comparison](label-comparison.md).
 
+## 2026-12-04
+
+Complete daily list.
+
+| Paper | Primary category | Review | Label source |
+| --- | --- | --- | --- |
+| [SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging](https://huggingface.co/papers/2603.26738) | Multimodal & generation |  | Keyword rules |
+| [Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal](https://huggingface.co/papers/2610.10703) | Evaluation & safety |  | Keyword rules |
+| [LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models](https://huggingface.co/papers/2611.25460) | Systems & efficiency | uncertain | Keyword rules |
+| [Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores](https://huggingface.co/papers/2611.28177) | Robotics |  | Keyword rules |
+| [Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing](https://huggingface.co/papers/2611.32562) | Multimodal & generation |  | Keyword rules |
+| [Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild](https://huggingface.co/papers/2611.33145) | Evaluation & safety | uncertain | Keyword rules |
+| [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://huggingface.co/papers/2611.34778) | Agents |  | Keyword rules |
+| [Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex](https://huggingface.co/papers/2611.36740) | Multimodal & generation |  | Keyword rules |
+| [Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models](https://huggingface.co/papers/2611.38866) | Multimodal & generation |  | Keyword rules |
+| [Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning](https://huggingface.co/papers/2611.40308) | Evaluation & safety | uncertain | Keyword rules |
+| [ZoomLynx: Learning to Zoom In on What Matters](https://huggingface.co/papers/2611.40816) | Multimodal & generation | uncertain | Keyword rules |
+| [CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://huggingface.co/papers/2611.40817) | Agents |  | Keyword rules |
+| [Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://huggingface.co/papers/2611.41408) | Multimodal & generation |  | Keyword rules |
+| [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659) | Evaluation & safety |  | Keyword rules |
+| [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World](https://huggingface.co/papers/2611.41695) | Agents |  | Keyword rules |
+| [PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act](https://huggingface.co/papers/2612.00725) | Evaluation & safety |  | Keyword rules |
+| [KnowinAgent-for-RoboDojo Technical Report](https://huggingface.co/papers/2612.01893) | Agents |  | Keyword rules |
+| [What and Where: Side-Decoupled Language-Image Pre-Training](https://huggingface.co/papers/2612.02243) | Multimodal & generation |  | Keyword rules |
+| [SkillVec: Extracting Composable Skills via Weight-Space Editing](https://huggingface.co/papers/2612.02295) | Agents |  | Keyword rules |
+| [A transductive framework for boosting zero-shot out-of-distribution detection](https://huggingface.co/papers/2612.02323) | Other / unclear | uncertain | Keyword rules |
+| [PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation](https://huggingface.co/papers/2612.02329) | Multimodal & generation |  | Keyword rules |
+| [Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332) | Agents |  | Keyword rules |
+| [A possible path towards intelligence](https://huggingface.co/papers/2612.02533) | Other / unclear | uncertain | Keyword rules |
+| [ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments](https://huggingface.co/papers/2612.02599) | Agents |  | Keyword rules |
+| [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://huggingface.co/papers/2612.02821) | Agents |  | Keyword rules |
+| [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://huggingface.co/papers/2612.03276) | Agents |  | Keyword rules |
+| [Rethinking Active Perception with Passive VLMs](https://huggingface.co/papers/2612.03306) | Multimodal & generation |  | Keyword rules |
+| [D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis](https://huggingface.co/papers/2612.03383) | Other / unclear | uncertain | Keyword rules |
+| [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411) | Agents | uncertain | Keyword rules |
+| [Complete3D: Unified 3D Scene Reconstruction and Completion](https://huggingface.co/papers/2612.03578) | Multimodal & generation |  | Keyword rules |
+| [Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω](https://huggingface.co/papers/2612.03699) | Robotics | uncertain | Keyword rules |
+| [Recurloop Transformer: Superposition Across Depth and Tokens](https://huggingface.co/papers/2612.03907) | Evaluation & safety |  | Keyword rules |
+| [Variable-size Discovery and Representation of Atomic Propositions](https://huggingface.co/papers/2612.04123) | Evaluation & safety | uncertain | Keyword rules |
+| [Native Autoregressive Few-step Video Diffusion Model](https://huggingface.co/papers/2612.04334) | Multimodal & generation | uncertain | Keyword rules |
+| [TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction](https://huggingface.co/papers/2612.04347) | Other / unclear | uncertain | Keyword rules |
+| [Grounded Policy Learning for Computer Use Agents](https://huggingface.co/papers/2612.04357) | Agents |  | Keyword rules |
+| [InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://huggingface.co/papers/2612.04415) | Agents |  | Keyword rules |
+| [Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights](https://huggingface.co/papers/2612.04520) | Systems & efficiency |  | Keyword rules |
+| [SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees](https://huggingface.co/papers/2612.04567) | Other / unclear | uncertain | Keyword rules |
+| [PixelProof: Visual Question Generation through Forward-Inverse Agreement](https://huggingface.co/papers/2612.04657) | Multimodal & generation | uncertain | Keyword rules |
+| [Nostos: Towards Place Permanence in Interactive World Generation](https://huggingface.co/papers/2612.04759) | Multimodal & generation |  | Keyword rules |
+| [DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR](https://huggingface.co/papers/2612.04814) | Systems & efficiency |  | Keyword rules |
+| [TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](https://huggingface.co/papers/2612.04874) | Agents | uncertain | Keyword rules |
+| [Copanion: Towards a Trustworthy Autonomous Research Agent](https://huggingface.co/papers/2612.04936) | Agents |  | Keyword rules |
+| [Predict the Product, Not the Observation: Product-Level World Models for Coding Agents](https://huggingface.co/papers/2612.04946) | Agents | uncertain | Keyword rules |
+| [Native Draft Architectures for Speculative Decoding in the Coding Era](https://huggingface.co/papers/2612.05048) | Systems & efficiency |  | Keyword rules |
+| [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086) | World models | uncertain | Keyword rules |
+| [From Intervention to Skill: Evolving Small--large Language Model Collaboration](https://huggingface.co/papers/2612.05100) | Systems & efficiency |  | Keyword rules |
+| [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://huggingface.co/papers/2612.05163) | Agents |  | Keyword rules |
+| [GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games](https://huggingface.co/papers/2612.05164) | Evaluation & safety |  | Keyword rules |
+| [SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding](https://huggingface.co/papers/2612.05210) | World models |  | Keyword rules |
+| [Compatible Multimodal Continual Learning Across Model Upgrades](https://huggingface.co/papers/2612.05233) | Multimodal & generation |  | Keyword rules |
+| [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://huggingface.co/papers/2612.05396) | Evaluation & safety |  | Keyword rules |
+| [Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](https://huggingface.co/papers/2612.05410) | Reasoning & learning |  | Keyword rules |
+| [AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition](https://huggingface.co/papers/2612.05439) | Other / unclear | uncertain | Keyword rules |
+| [A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange](https://huggingface.co/papers/2612.05462) | Other / unclear | uncertain | Keyword rules |
+| [RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine](https://huggingface.co/papers/2612.05501) | Multimodal & generation |  | Keyword rules |
+| [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524) | World models |  | Keyword rules |
+| [TensorLean: Formal Verification of Production GPU Kernels](https://huggingface.co/papers/2612.05654) | Other / unclear | uncertain | Keyword rules |
+| [Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?](https://huggingface.co/papers/2612.05675) | Evaluation & safety |  | Keyword rules |
+| [Probabilistic Transformers for Generative Models](https://huggingface.co/papers/2612.05810) | Other / unclear | uncertain | Keyword rules |
+| [PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs](https://huggingface.co/papers/2612.05855) | Multimodal & generation |  | Keyword rules |
+| [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://huggingface.co/papers/2612.05986) | World models |  | Keyword rules |
+| [Towards Training Your Language Flow Model from Scratch](https://huggingface.co/papers/2612.06003) | Reasoning & learning |  | Keyword rules |
+| [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://huggingface.co/papers/2612.06090) | Robotics | uncertain | Keyword rules |
+| [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](https://huggingface.co/papers/2612.06137) | Agents | uncertain | Keyword rules |
+| [NetHack+: A Configurable Environment for Long-Horizon Agent Research](https://huggingface.co/papers/2612.06161) | Agents |  | Keyword rules |
+| [Diffusion-Based View Synthesis Revisited](https://huggingface.co/papers/2612.06207) | Other / unclear | uncertain | Keyword rules |
+| [Rethinking Text Simplification Evaluation as Preference Learning](https://huggingface.co/papers/2612.06254) | Other / unclear | uncertain | Keyword rules |
+| [IPE: Inverse Physics Engine for Video](https://huggingface.co/papers/2612.06280) | Other / unclear | uncertain | Keyword rules |
+| [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](https://huggingface.co/papers/2612.06293) | Systems & efficiency |  | Keyword rules |
+| [DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator](https://huggingface.co/papers/2612.06298) | Multimodal & generation |  | Keyword rules |
+| [Self-Reinforcing Creativity in Diffusion Generative Models](https://huggingface.co/papers/2612.06302) | Other / unclear | uncertain | Keyword rules |
+| [Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing](https://huggingface.co/papers/2612.06310) | Multimodal & generation |  | Keyword rules |
+| [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://huggingface.co/papers/2612.06312) | World models |  | Keyword rules |
+| [ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?](https://huggingface.co/papers/2612.06314) | Other / unclear | uncertain | Keyword rules |
+| [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](https://huggingface.co/papers/2612.06318) | Other / unclear | uncertain | Keyword rules |
+| [Agentic Geometric Perception](https://huggingface.co/papers/2612.06322) | Agents |  | Keyword rules |
+
 ## 2026-12-03
 
 Complete daily list.
@@ -365,33 +450,4 @@ Complete daily list.
 
 | Paper | Primary category | Review | Label source |
 | --- | --- | --- | --- |
-
-## 2026-11-27
-
-Complete daily list.
-
-| Paper | Primary category | Review | Label source |
-| --- | --- | --- | --- |
-| [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](https://huggingface.co/papers/2611.27112) | Agents |  | Keyword rules |
-| [Guarding with Judgment: Learning to Intervene for Multimodal Safety](https://huggingface.co/papers/2611.28849) | Multimodal & generation |  | Keyword rules |
-| [Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning](https://huggingface.co/papers/2611.30025) | Other / unclear | uncertain | Keyword rules |
-| [When an AI agent makes a mistake in a database, what decides the damage?](https://huggingface.co/papers/2611.30483) | Agents |  | Keyword rules |
-| [Revisiting LLMs as Context Engineers](https://huggingface.co/papers/2611.30494) | Reasoning & learning |  | Keyword rules |
-| [BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models](https://huggingface.co/papers/2611.30723) | Other / unclear | uncertain | Keyword rules |
-| [So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes](https://huggingface.co/papers/2611.31155) | Other / unclear | uncertain | Keyword rules |
-| [Pretrained Tabular Features and the Measurement of Financial Proximity](https://huggingface.co/papers/2611.31491) | Evaluation & safety |  | Keyword rules |
-| [InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion](https://huggingface.co/papers/2611.31516) | Other / unclear | uncertain | Keyword rules |
-| [What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models](https://huggingface.co/papers/2611.31619) | Other / unclear | uncertain | Keyword rules |
-| [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](https://huggingface.co/papers/2611.32238) | Agents |  | Keyword rules |
-| [Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration](https://huggingface.co/papers/2611.32993) | Evaluation & safety | uncertain | Keyword rules |
-| [LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing](https://huggingface.co/papers/2611.33885) | Other / unclear | uncertain | Keyword rules |
-| [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](https://huggingface.co/papers/2611.34051) | Other / unclear | uncertain | Keyword rules |
-| [OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://huggingface.co/papers/2611.34232) | Evaluation & safety |  | Keyword rules |
-| [StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation](https://huggingface.co/papers/2611.34290) | Multimodal & generation | uncertain | Keyword rules |
-| [ProxyGenBench: Benchmarking Proxy-Guided Video Generation](https://huggingface.co/papers/2611.34457) | Multimodal & generation | uncertain | Keyword rules |
-| [ShowNow: Fine-Grained Speculative Streaming for Responsive World Models](https://huggingface.co/papers/2611.34693) | World models |  | Keyword rules |
-| [Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection](https://huggingface.co/papers/2611.34719) | Other / unclear | uncertain | Keyword rules |
-| [Generation as Reverse Encoding](https://huggingface.co/papers/2611.34782) | Other / unclear | uncertain | Keyword rules |
-| [Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models](https://huggingface.co/papers/2611.34813) | Agents | uncertain | Keyword rules |
-| [DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](https://huggingface.co/papers/2611.34852) | Evaluation & safety |  | Keyword rules |
 
