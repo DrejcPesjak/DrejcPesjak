@@ -4,6 +4,13 @@ Dates are HF daily-list dates, not original publication dates. Repeat appearance
 
 Label sources distinguish Codex bootstrap review, local keyword rules, and optional HF inference. Rule scores are heuristic; they are not calibrated probabilities. [Bootstrap audit](labeling-bootstrap.md) · [Rule comparison](label-comparison.md).
 
+## 2026-12-12
+
+Complete daily list.
+
+| Paper | Primary category | Review | Label source |
+| --- | --- | --- | --- |
+
 ## 2026-12-11
 
 Complete daily list.
@@ -342,13 +349,6 @@ Complete daily list.
 | [StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](https://huggingface.co/papers/2612.07985) | Robotics |  | Keyword rules |
 
 ## 2026-12-06
-
-Complete daily list.
-
-| Paper | Primary category | Review | Label source |
-| --- | --- | --- | --- |
-
-## 2026-12-05
 
 Complete daily list.
 
