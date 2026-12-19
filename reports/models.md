@@ -1,59 +1,59 @@
 # Model observations
 
-Snapshot: 2026-12-18 UTC. Downloads cover the preceding 30 days.
+Snapshot: 2026-12-19 UTC. Downloads cover the preceding 30 days.
 
 Colors identify the publishing account, not inferred ancestry. VLMs that generate text are eligible. Size is HF’s structured total parameter count; MoE totals include all experts. This is a bounded sample, not a quality ranking.
 
 | Model | Publisher | Total parameters | 30-day downloads | Task |
 | --- | --- | ---: | ---: | --- |
-| [openai-community/gpt2](https://huggingface.co/openai-community/gpt2) | Other | 137,022,720 | 29,981,623 | text-generation |
-| [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | Qwen / Alibaba | 4,022,468,096 | 16,637,822 | text-generation |
-| [deepseek-ai/DeepSeek-V3.2](https://huggingface.co/deepseek-ai/DeepSeek-V3.2) | DeepSeek | 685,355,329,792 | 14,435,913 | text-generation |
-| [microsoft/Florence-2-base](https://huggingface.co/microsoft/Florence-2-base) | Other | 231,567,705 | 12,323,359 | image-text-to-text |
-| [Qwen/Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B) | Qwen / Alibaba | 14,768,307,200 | 12,203,235 | text-generation |
-| [Qwen/Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) | Qwen / Alibaba | 751,632,384 | 11,417,757 | text-generation |
-| [openai/gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) | OpenAI | 20,914,757,184 | 5,375,563 | text-generation |
-| [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | Qwen / Alibaba | 8,190,735,360 | 5,361,453 | text-generation |
-| [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Google | 31,273,088,876 | 5,013,511 | image-text-to-text |
-| [dphn/dolphin-2.9.1-yi-1.5-34b](https://huggingface.co/dphn/dolphin-2.9.1-yi-1.5-34b) | Other | 34,388,917,248 | 4,824,651 | text-generation |
-| [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | Qwen / Alibaba | 7,615,616,512 | 4,638,682 | text-generation |
-| [Qwen/Qwen3-32B](https://huggingface.co/Qwen/Qwen3-32B) | Qwen / Alibaba | 32,762,123,264 | 3,987,744 | text-generation |
-| [Qwen/Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | Qwen / Alibaba | 9,653,104,368 | 3,814,413 | image-text-to-text |
-| [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Other | 321,323,031,390 | 3,665,375 | image-text-to-text |
-| [Qwen/Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | Qwen / Alibaba | 494,032,768 | 3,613,887 | text-generation |
-| [baidu/Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) | Other | 3,336,106,240 | 3,567,908 | image-text-to-text |
-| [meta-llama/Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | Meta | 8,030,261,248 | 3,553,697 | text-generation |
-| [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Qwen / Alibaba | 27,781,427,952 | 3,506,486 | image-text-to-text |
-| [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | Qwen / Alibaba | 4,659,865,088 | 3,492,499 | image-text-to-text |
-| [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Google | 7,996,156,490 | 3,322,778 | any-to-any |
-| [Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) | Qwen / Alibaba | 1,543,714,304 | 3,310,099 | text-generation |
-| [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Qwen / Alibaba | 35,951,822,704 | 3,283,145 | image-text-to-text |
-| [Qwen/Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) | Qwen / Alibaba | 4,022,468,096 | 3,270,582 | text-generation |
-| [Qwen/Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) | Qwen / Alibaba | 8,767,123,696 | 3,096,729 | image-text-to-text |
-| [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Google | 25,805,936,206 | 3,041,453 | image-text-to-text |
-| [Qwen/Qwen2.5-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct) | Qwen / Alibaba | 8,292,166,656 | 2,769,999 | image-text-to-text |
-| [google/gemma-4-E2B-it](https://huggingface.co/google/gemma-4-E2B-it) | Google | 5,123,178,051 | 2,478,822 | any-to-any |
-| [deepseek-ai/DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) | DeepSeek | 684,489,845,504 | 2,199,070 | text-generation |
-| [Qwen/Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) | Qwen / Alibaba | 3,085,938,688 | 2,166,454 | text-generation |
-| [Qwen/Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) | Qwen / Alibaba | 2,031,739,904 | 1,813,040 | text-generation |
-| [openai/gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) | OpenAI | 116,829,156,672 | 1,722,961 | text-generation |
-| [Qwen/Qwen3-Coder-30B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) | Qwen / Alibaba | 30,532,122,624 | 1,572,344 | text-generation |
-| [meta-llama/Llama-3.2-1B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) | Meta | 1,235,814,400 | 1,562,699 | text-generation |
-| [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Google | 11,959,730,224 | 1,417,837 | any-to-any |
-| [zai-org/GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) | Other | 753,329,940,480 | 647,679 | text-generation |
-| [meta-llama/Meta-Llama-3-8B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct) | Meta | 8,030,261,248 | 554,133 | text-generation |
-| [LiquidAI/LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) | Other | 1,728,801,536 | 152,032 | text-generation |
-| [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Other | 15,002,556,640 | 84,916 | text-generation |
-| [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) | Other | 4,169,800,704 | 19,732 | text-generation |
-| [BILGEM-AI/Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base) | Other | 9,031,693,312 | 8,122 | text-generation |
-| [nokeepai/Qwen4-35B-A3B-Unbound](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound) | Other | 56,823,261,843 | 6,421 | text-generation |
-| [Zyphra/ZAYA1.5-8B-Diffusion](https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion) | Other | 9,511,905,784 | 4,128 | text-generation |
-| [Aleph-Alpha/Bienenelfe-Mini](https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini) | Other | 11,924,513,024 | 3,487 | text-generation |
-| [OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED](https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED) | Other | 2,780,110,363,392 | 1,245 | text-generation |
-| [Maincode/Matilda-Quokka-1-40B](https://huggingface.co/Maincode/Matilda-Quokka-1-40B) | Other | 39,098,816,256 | 1,068 | text-generation |
-| [sabicap/sabi-noema-1.5](https://huggingface.co/sabicap/sabi-noema-1.5) | Other | 27,356,728,560 | 545 | text-generation |
-| [GeneralReasoning/Relic-Y2K-20B-Chat](https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat) | Other | 20,356,438,400 | 437 | text-generation |
-| [HuggingFaceSwarms/SmolSwarm-9B](https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B) | Other | 9,409,813,744 | 198 | text-generation |
+| [openai-community/gpt2](https://huggingface.co/openai-community/gpt2) | Other | 137,022,720 | 29,393,240 | text-generation |
+| [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | Qwen / Alibaba | 4,022,468,096 | 16,603,278 | text-generation |
+| [deepseek-ai/DeepSeek-V3.2](https://huggingface.co/deepseek-ai/DeepSeek-V3.2) | DeepSeek | 685,355,329,792 | 14,278,925 | text-generation |
+| [Qwen/Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B) | Qwen / Alibaba | 14,768,307,200 | 12,146,084 | text-generation |
+| [microsoft/Florence-2-base](https://huggingface.co/microsoft/Florence-2-base) | Other | 231,567,705 | 11,726,004 | image-text-to-text |
+| [Qwen/Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) | Qwen / Alibaba | 751,632,384 | 11,229,590 | text-generation |
+| [openai/gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) | OpenAI | 20,914,757,184 | 5,307,766 | text-generation |
+| [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | Qwen / Alibaba | 8,190,735,360 | 5,206,068 | text-generation |
+| [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Google | 31,273,088,876 | 4,966,747 | image-text-to-text |
+| [dphn/dolphin-2.9.1-yi-1.5-34b](https://huggingface.co/dphn/dolphin-2.9.1-yi-1.5-34b) | Other | 34,388,917,248 | 4,807,222 | text-generation |
+| [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | Qwen / Alibaba | 7,615,616,512 | 4,710,442 | text-generation |
+| [Qwen/Qwen3-32B](https://huggingface.co/Qwen/Qwen3-32B) | Qwen / Alibaba | 32,762,123,264 | 3,965,462 | text-generation |
+| [Qwen/Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | Qwen / Alibaba | 9,653,104,368 | 3,766,210 | image-text-to-text |
+| [Qwen/Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | Qwen / Alibaba | 494,032,768 | 3,604,122 | text-generation |
+| [meta-llama/Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | Meta | 8,030,261,248 | 3,532,234 | text-generation |
+| [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | Qwen / Alibaba | 4,659,865,088 | 3,509,482 | image-text-to-text |
+| [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Qwen / Alibaba | 27,781,427,952 | 3,495,870 | image-text-to-text |
+| [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Other | 321,323,031,390 | 3,454,782 | image-text-to-text |
+| [baidu/Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) | Other | 3,336,106,240 | 3,443,722 | image-text-to-text |
+| [Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) | Qwen / Alibaba | 1,543,714,304 | 3,314,765 | text-generation |
+| [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Google | 7,996,156,490 | 3,304,410 | any-to-any |
+| [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Qwen / Alibaba | 35,951,822,704 | 3,262,191 | image-text-to-text |
+| [Qwen/Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) | Qwen / Alibaba | 4,022,468,096 | 3,189,663 | text-generation |
+| [Qwen/Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) | Qwen / Alibaba | 8,767,123,696 | 2,985,173 | image-text-to-text |
+| [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Google | 25,805,936,206 | 2,973,671 | image-text-to-text |
+| [Qwen/Qwen2.5-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct) | Qwen / Alibaba | 8,292,166,656 | 2,705,850 | image-text-to-text |
+| [google/gemma-4-E2B-it](https://huggingface.co/google/gemma-4-E2B-it) | Google | 5,123,178,051 | 2,453,875 | any-to-any |
+| [deepseek-ai/DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) | DeepSeek | 684,489,845,504 | 2,213,718 | text-generation |
+| [Qwen/Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) | Qwen / Alibaba | 3,085,938,688 | 2,158,566 | text-generation |
+| [Qwen/Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) | Qwen / Alibaba | 2,031,739,904 | 1,825,254 | text-generation |
+| [openai/gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) | OpenAI | 116,829,156,672 | 1,693,465 | text-generation |
+| [Qwen/Qwen3-Coder-30B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) | Qwen / Alibaba | 30,532,122,624 | 1,563,479 | text-generation |
+| [meta-llama/Llama-3.2-1B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) | Meta | 1,235,814,400 | 1,547,300 | text-generation |
+| [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Google | 11,959,730,224 | 1,424,462 | any-to-any |
+| [zai-org/GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) | Other | 753,329,940,480 | 658,289 | text-generation |
+| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Other | 26,388,646,440 | 561,240 | image-text-to-text |
+| [meta-llama/Meta-Llama-3-8B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct) | Meta | 8,030,261,248 | 546,524 | text-generation |
+| [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Other | 15,002,556,640 | 93,759 | text-generation |
+| [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) | Other | 4,169,800,704 | 21,113 | text-generation |
+| [BILGEM-AI/Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base) | Other | 9,031,693,312 | 8,523 | text-generation |
+| [nokeepai/Qwen4-35B-A3B-Unbound](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound) | Other | 56,823,261,843 | 6,929 | text-generation |
+| [Zyphra/ZAYA1.5-8B-Diffusion](https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion) | Other | 9,511,905,784 | 4,506 | text-generation |
+| [Aleph-Alpha/Bienenelfe-Mini](https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini) | Other | 11,924,513,024 | 3,858 | text-generation |
+| [OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED](https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED) | Other | 2,780,110,363,392 | 1,480 | text-generation |
+| [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) | Other | 31,577,937,344 | 1,392 | text-generation |
+| [GeneralReasoning/Relic-Y2K-20B-Chat](https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat) | Other | 20,356,438,400 | 1,153 | text-generation |
+| [sabicap/sabi-noema-1.5](https://huggingface.co/sabicap/sabi-noema-1.5) | Other | 27,356,728,560 | 1,001 | text-generation |
+| [HuggingFaceSwarms/SmolSwarm-9B](https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B) | Other | 9,409,813,744 | 687 | text-generation |
 
 ## Excluded candidates
 
@@ -68,81 +68,80 @@ Colors identify the publishing account, not inferred ancestry. VLMs that generat
 | strata-engine/Qwen4-35B-A3B-Strata | adapter or quantized conversion |
 | nvidia/Qwen3.6-35B-A3B-NVFP4 | adapter or quantized conversion |
 | JonathanColetti/Qwen3.8-27B-Uncensored-GGUF | adapter or quantized conversion |
-| ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF | adapter or quantized conversion |
-| ornith-ai/Ornith-1.0-9B-GGUF | adapter or quantized conversion |
 | OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF | adapter or quantized conversion |
+| ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF | adapter or quantized conversion |
 | prism-ml/Ternary-Bonsai-2.5-27B-GGUF | adapter or quantized conversion |
-| Qwen/Qwen3-4B-Instruct-2507-FP8 | adapter or quantized conversion |
+| ornith-ai/Ornith-1.0-9B-GGUF | adapter or quantized conversion |
 | AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF | adapter or quantized conversion |
+| Qwen/Qwen3-4B-Instruct-2507-FP8 | adapter or quantized conversion |
 | OsaurusAI/Diplodocus-preview-GGUF | adapter or quantized conversion |
 | ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF | adapter or quantized conversion |
-| kindlingai/glm-5.3-exlr8-k2-k3-k4 | adapter or quantized conversion |
 | Qwen/Qwen3-14B-AWQ | adapter or quantized conversion |
 | Qwen/Qwen3-30B-A3B-Instruct-2507-FP8 | adapter or quantized conversion |
+| kindlingai/glm-5.3-exlr8-k2-k3-k4 | adapter or quantized conversion |
 | LoyalAI/loyal-6gb | adapter or quantized conversion |
 | banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | adapter or quantized conversion |
 | AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF | adapter or quantized conversion |
-| ego-ai/Gemma-4-31B-Persona-Voice-GGUF | adapter or quantized conversion |
 | nvidia/Qwen4-35B-A3B-NVFP4 | adapter or quantized conversion |
+| ego-ai/Gemma-4-31B-Persona-Voice-GGUF | adapter or quantized conversion |
+| perplexity-ai/hydra-1-flash | adapter or quantized conversion |
 | Amazon-FMR/Ergo | adapter or quantized conversion |
 | orcarouter/Qwen4-35B-A3B-abliterated-GGUF | adapter or quantized conversion |
-| perplexity-ai/hydra-1-flash | adapter or quantized conversion |
-| Nanbeige/Nanbeige4.3-3B-GGUF | adapter or quantized conversion |
-| shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB | adapter or quantized conversion |
 | peasantsmith/DeepSeek-V4.1-Flash-1214-Maya-GGUF | adapter or quantized conversion |
 | 0xSero/DeepSeek-V4.1-Flash-1214-Obliterated | adapter or quantized conversion |
-| AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF | adapter or quantized conversion |
+| LoyalAI/Pack-of-Pups | total parameter count unavailable |
 | joshuaswarren/SelfForge-35B | adapter or quantized conversion |
+| shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB | adapter or quantized conversion |
+| Nanbeige/Nanbeige4.3-3B-GGUF | adapter or quantized conversion |
 | SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF | adapter or quantized conversion |
-| shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB | adapter or quantized conversion |
-| nvidia/Qwen3.8-27B-SoloSpec | adapter or quantized conversion |
 | aicodeking2/panda-1 | adapter or quantized conversion |
-| Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF | adapter or quantized conversion |
+| nvidia/Qwen3.8-27B-SoloSpec | adapter or quantized conversion |
 | orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF | adapter or quantized conversion |
 | unsloth/Qwen4-35B-A3B-GGUF | adapter or quantized conversion |
 | AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF | adapter or quantized conversion |
 | unsloth/Inkling-2-Mini-GGUF | adapter or quantized conversion |
 | unsloth/Qwen3.8-Flash-Next-GGUF | adapter or quantized conversion |
-| ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF | adapter or quantized conversion |
 | SC117/Qwen4-35B-A3B-abliterated-UD-GGUF | adapter or quantized conversion |
+| ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF | adapter or quantized conversion |
 | OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF | adapter or quantized conversion |
-| unsloth/gemma-4-26B-A4B-it-GGUF | adapter or quantized conversion |
 | AtomicChat/Inkling-2-Mini-Uncensored-GGUF | adapter or quantized conversion |
 | ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF | adapter or quantized conversion |
+| unsloth/gemma-4-26B-A4B-it-GGUF | adapter or quantized conversion |
 | huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF | adapter or quantized conversion |
 | synthetic0x/Qwen4-35B-A3B-Heretic-GGUF | adapter or quantized conversion |
 | Qwen/Qwen3.8-27B-FP8 | adapter or quantized conversion |
 | unsloth/Qwen3.5-9B-GGUF | adapter or quantized conversion |
 | agentionai/Qwen3.8-Flash-Next-Gyro-GGUF | adapter or quantized conversion |
-| unsloth/Qwen3.6-35B-A3B-MTP-GGUF | adapter or quantized conversion |
 | SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF | adapter or quantized conversion |
+| unsloth/Qwen3.6-35B-A3B-MTP-GGUF | adapter or quantized conversion |
 | ukisai/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-GGUF | adapter or quantized conversion |
 | Qwen/Qwen3-VL-8B-Instruct-GGUF | adapter or quantized conversion |
-| byteshape/Qwen3.8-27B-GGUF | adapter or quantized conversion |
 | DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF | adapter or quantized conversion |
+| byteshape/Qwen3.8-27B-GGUF | adapter or quantized conversion |
+| huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF | adapter or quantized conversion |
 | turintech/gemma-4-E2B-it-Artemis-GGUF | adapter or quantized conversion |
 | prism-ml/Ternary-Bonsai-2-9B-gguf | adapter or quantized conversion |
 | prism-ml/Ternary-Bonsai-2-2B-gguf | adapter or quantized conversion |
-| huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF | adapter or quantized conversion |
 | dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF | adapter or quantized conversion |
+| nokeepai/Qwen4-35B-A3B-Unbound-GGUF | adapter or quantized conversion |
 | peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP | adapter or quantized conversion |
-| unsloth/Qwen3.6-35B-A3B-GGUF | adapter or quantized conversion |
 | unsloth/gemma-4-12b-it-GGUF | adapter or quantized conversion |
 | mistralai/NemoChonk-Nano-95B-A7B-Preview | total parameter count unavailable |
 | mistralai/NemoChonk-Flash-422B-A24B-Preview | total parameter count unavailable |
 | unsloth/DeepSeek-V4.1-Flash-1214-GGUF | adapter or quantized conversion |
+| unsloth/Muse-Glimmer-1.5-30B-GGUF | adapter or quantized conversion |
 | ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF | adapter or quantized conversion |
+| meta-models/Muse-Glimmer-1.5-30B-GGUF | adapter or quantized conversion |
+| AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF | adapter or quantized conversion |
 | ukisai/Swift-Qwen4-35B-A3B-GGUF | adapter or quantized conversion |
-| nokeepai/Qwen4-35B-A3B-Unbound-GGUF | adapter or quantized conversion |
-| sergiogmn/Qwen4-35B-A3B-Cyber-GGUF | adapter or quantized conversion |
-| ukisai/Swift-Qwen4-35B-A3B-Basalt | adapter or quantized conversion |
 | Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw | adapter or quantized conversion |
-| QUASAR-QAT/Qwen4-35B-A3B-GGUF | adapter or quantized conversion |
-| LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA | adapter or quantized conversion |
-| nokeepai/Qwen4-35B-A3B-Unbound-Basalt | adapter or quantized conversion |
+| sergiogmn/Qwen4-35B-A3B-Cyber-GGUF | adapter or quantized conversion |
 | HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced | adapter or quantized conversion |
-| Qwen/Qwen4-35B-A3B-FP8 | adapter or quantized conversion |
-| SC117/Qwen4-35B-A3B-abliterated-Strata | adapter or quantized conversion |
+| ukisai/Swift-Qwen4-35B-A3B-Basalt | adapter or quantized conversion |
+| nokeepai/Qwen4-35B-A3B-Unbound-Basalt | adapter or quantized conversion |
+| LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA | adapter or quantized conversion |
+| meta-models/Muse-Glimmer-1.5-30B-NVFP4 | adapter or quantized conversion |
+| QUASAR-QAT/Qwen4-35B-A3B-GGUF | adapter or quantized conversion |
 | bartowski/TheDrummer_Artemis-31B-v1.2-GGUF | adapter or quantized conversion |
 | google/gemma-4-12B-it-qat-q4_0-gguf | adapter or quantized conversion |
 | lmstudio-community/gemma-4-E4B-it-MLX-4bit | adapter or quantized conversion |
@@ -151,14 +150,14 @@ Colors identify the publishing account, not inferred ancestry. VLMs that generat
 | lmstudio-community/gemma-4-E4B-it-MLX-6bit | adapter or quantized conversion |
 | unsloth/gemma-4-E2B-it-qat-mobile-GGUF | adapter or quantized conversion |
 | google/gemma-4-E4B-it-qat-q4_0-gguf | adapter or quantized conversion |
-| ggml-org/gemma-4-E2B-it-GGUF | adapter or quantized conversion |
 | google/gemma-4-12B-it-qat-w4a16-ct | adapter or quantized conversion |
-| LiquidAI/LFM3-Audio-2B-GGUF | adapter or quantized conversion |
-| google/gemma-4-E2B-it-qat-q4_0-gguf | adapter or quantized conversion |
-| ggml-org/gemma-4-E4B-it-GGUF | adapter or quantized conversion |
+| ggml-org/gemma-4-E2B-it-GGUF | adapter or quantized conversion |
 | unsloth/medgemma-2-E4B-it-GGUF | adapter or quantized conversion |
-| google/gemma-4-E2B-it-qat-w4a16-ct | adapter or quantized conversion |
+| LiquidAI/LFM3-Audio-2B-GGUF | adapter or quantized conversion |
+| ggml-org/gemma-4-E4B-it-GGUF | adapter or quantized conversion |
+| google/gemma-4-E2B-it-qat-q4_0-gguf | adapter or quantized conversion |
 | Comfy-Org/SenseNova-U1 | total parameter count unavailable |
+| google/gemma-4-E2B-it-qat-w4a16-ct | adapter or quantized conversion |
 | lmstudio-community/gemma-4-12B-it-MLX-4bit | adapter or quantized conversion |
 | lmstudio-community/gemma-4-12B-it-MLX-8bit | adapter or quantized conversion |
 | lmstudio-community/gemma-4-12B-it-MLX-6bit | adapter or quantized conversion |
@@ -166,14 +165,14 @@ Colors identify the publishing account, not inferred ancestry. VLMs that generat
 | ggml-org/Qwen2.5-Omni-3B-GGUF | adapter or quantized conversion |
 | llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF | adapter or quantized conversion |
 | lmstudio-community/gemma-4-E2B-it-MLX-4bit | adapter or quantized conversion |
+| ggml-org/gemma-4-12B-it-GGUF | adapter or quantized conversion |
 | lmstudio-community/gemma-4-E2B-it-MLX-8bit | adapter or quantized conversion |
 | lmstudio-community/gemma-4-E2B-it-MLX-5bit | adapter or quantized conversion |
-| google/gemma-4-E4B-it-qat-w4a16-ct | adapter or quantized conversion |
 | lmstudio-community/gemma-4-E2B-it-MLX-6bit | adapter or quantized conversion |
 | LiquidAI/LFM3-Omni-2B-GGUF | adapter or quantized conversion |
-| ggml-org/gemma-4-12B-it-GGUF | adapter or quantized conversion |
-| ggml-org/Qwen2.5-Omni-7B-GGUF | adapter or quantized conversion |
+| google/gemma-4-E4B-it-qat-w4a16-ct | adapter or quantized conversion |
 | unsloth/gemma-4-12B-it-qat-GGUF | adapter or quantized conversion |
+| ggml-org/Qwen2.5-Omni-7B-GGUF | adapter or quantized conversion |
 | openbmb/MiniCPM-o-4_5-gguf | adapter or quantized conversion |
 | taronaeo/Gemma-4-E4B-IT-BE-GGUF | adapter or quantized conversion |
 | kareemgameel/Swooplet-Omni-2B | adapter or quantized conversion |
@@ -182,7 +181,7 @@ Colors identify the publishing account, not inferred ancestry. VLMs that generat
 | huihui-ai/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated-GGUF | adapter or quantized conversion |
 | huihui-ai/Huihui-gemma-4-E4B-it-qat-q4_0-unquantized-abliterated-GGUF | adapter or quantized conversion |
 | google/gemma-4-E2B-it-qat-mobile-transformers | adapter or quantized conversion |
-| llmfan46/gemma-4-12B-it-uncensored-heretic-GGUF | adapter or quantized conversion |
+| bartowski/TheDrummer_Orion-26B-A4B-v1.1-GGUF | adapter or quantized conversion |
 | master-is-six/Gemma-4-E2B-RP-Uncensored-Abliterated-GGUF | adapter or quantized conversion |
+| benthecarman/gemma-4-12B-it-uncensored-GGUF | adapter or quantized conversion |
 | unsloth/Qwen2.5-Omni-7B-GGUF | adapter or quantized conversion |
-| Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control | total parameter count unavailable |
