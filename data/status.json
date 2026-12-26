@@ -1,11 +1,11 @@
 {
   "classification_backend": "rules",
   "classifier_requests": 0,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "errors": [],
   "hub_requests": 8,
   "labels_applied": 42,
-  "rule_predictions": 3856,
+  "rule_predictions": 3898,
   "rules_recomputed": 42,
   "svg_patches": {
     "models": {
@@ -17,8 +17,8 @@
     "papers": {
       "added": 43,
       "changed": true,
-      "removed": 47,
-      "updated": 210
+      "removed": 59,
+      "updated": 194
     }
   }
 }
